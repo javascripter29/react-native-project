@@ -1,4 +1,4 @@
-📱 Article Feed Mobile App
+## 📱 Article Feed Mobile App
 
 An Expo React Native application that presents a clean article feed with detail screens, custom fonts, and a dark/light theme switcher. Built as a compact mobile project that demonstrates practical UI composition, navigation, form handling, and state management.
 
